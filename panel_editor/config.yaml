@@ -1,5 +1,5 @@
 name: Panel editor
-version: "0.1.3"
+version: "0.1.5"
 image: ghcr.io/fabianluque/panel-editor
 slug: panel_editor
 description: Edits the pages and cards on the Panel Voice wall panels
