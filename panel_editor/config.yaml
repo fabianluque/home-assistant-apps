@@ -1,5 +1,5 @@
 name: Home Dashboard
-version: "0.1.25"
+version: "0.1.27"
 image: ghcr.io/fabianluque/panel-editor
 # Stays as it was before the new name. Home Assistant knows the app by it.
 slug: panel_editor
