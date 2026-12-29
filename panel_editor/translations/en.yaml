@@ -1,0 +1,9 @@
+configuration:
+  xai_api_key:
+    name: xAI API key
+    description: For talking to Grok. It stays in this app, and never reaches the panels.
+  model:
+    name: Model
+    description: The Grok voice model.
+network:
+  8090/tcp: Where the panels connect to talk

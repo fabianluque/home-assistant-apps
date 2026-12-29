@@ -1,14 +1,23 @@
-name: Panel editor
-version: "0.1.22"
+name: Home Dashboard
+version: "0.1.25"
 image: ghcr.io/fabianluque/panel-editor
+# Stays as it was before the new name. Home Assistant knows the app by it.
 slug: panel_editor
-description: Edits the pages and cards on the Panel Voice wall panels
+description: The wall panels' pages and cards, and their conversations with Grok
 arch:
   - aarch64
   - amd64
 init: false
 ingress: true
 panel_icon: mdi:tablet-dashboard
-panel_title: Panels
+panel_title: Home Dashboard
 panel_admin: true
 homeassistant_api: true
+ports:
+  8090/tcp: 8090
+options:
+  xai_api_key: ""
+  model: grok-voice-think-fast-2.0
+schema:
+  xai_api_key: password
+  model: str
